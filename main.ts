@@ -1,3 +1,4 @@
+// The complaint deletes itself: meta-pain, deadpan survey twist.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
